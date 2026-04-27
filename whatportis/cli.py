@@ -72,16 +72,7 @@ def update_db(ctx, param, value):
     This callback downloads the official CSV file provided by IANA,
     parses it and populates the database as a JSON file.
     """
-    if not value or ctx.resilient_parsing:
-        return
-
-    # Check if the file exists
-    if not click.confirm("Previous database will be updated, do you want to continue?"):
-        click.echo("Bye.")
-        ctx.exit()
-
-    populate_db()
-    ctx.exit()
+    pass
 
 
 # Change the server help if flask is installed
